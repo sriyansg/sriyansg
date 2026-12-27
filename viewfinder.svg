@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 340" width="1080" height="340">
+<title>Sriyans Ghose | Software, AI and photography</title>
+<defs><radialGradient id="sky" cx="78%" cy="50%" r="68%"><stop stop-color="#482552"/><stop offset=".54" stop-color="#191833"/><stop offset="1" stop-color="#090e1b"/></radialGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff2ac"/><stop offset=".49" stop-color="#ff9167"/><stop offset="1" stop-color="#ff447c"/></linearGradient>
+<clipPath id="disc"><circle cx="835" cy="170" r="104"/></clipPath></defs>
+<rect width="1080" height="340" rx="22" fill="url(#sky)"/>
+<g fill="#ffedd5"><circle cx="605" cy="10" r="1.4" opacity=".6"/>
+<circle cx="742" cy="23" r="0.7" opacity=".6"/>
+<circle cx="879" cy="62" r="0.7" opacity=".6"/>
+<circle cx="1016" cy="127" r="0.7" opacity=".6"/>
+<circle cx="713" cy="218" r="0.7" opacity=".6"/>
+<circle cx="850" cy="15" r="1.4" opacity=".6"/>
+<circle cx="987" cy="158" r="0.7" opacity=".6"/>
+<circle cx="684" cy="327" r="0.7" opacity=".6"/>
+<circle cx="821" cy="202" r="0.7" opacity=".6"/>
+<circle cx="958" cy="103" r="0.7" opacity=".6"/>
+<circle cx="655" cy="30" r="1.4" opacity=".6"/>
+<circle cx="792" cy="303" r="0.7" opacity=".6"/>
+<circle cx="929" cy="282" r="0.7" opacity=".6"/>
+<circle cx="626" cy="287" r="0.7" opacity=".6"/>
+<circle cx="763" cy="318" r="0.7" opacity=".6"/>
+<circle cx="900" cy="55" r="1.4" opacity=".6"/>
+<circle cx="1037" cy="138" r="0.7" opacity=".6"/>
+<circle cx="734" cy="247" r="0.7" opacity=".6"/>
+<circle cx="871" cy="62" r="0.7" opacity=".6"/>
+<circle cx="1008" cy="223" r="0.7" opacity=".6"/>
+<circle cx="705" cy="90" r="1.4" opacity=".6"/>
+<circle cx="842" cy="303" r="0.7" opacity=".6"/>
+<circle cx="979" cy="222" r="0.7" opacity=".6"/>
+<circle cx="676" cy="167" r="0.7" opacity=".6"/>
+<circle cx="813" cy="138" r="0.7" opacity=".6"/>
+<circle cx="950" cy="135" r="1.4" opacity=".6"/>
+<circle cx="647" cy="158" r="0.7" opacity=".6"/>
+<circle cx="784" cy="207" r="0.7" opacity=".6"/>
+<circle cx="921" cy="282" r="0.7" opacity=".6"/>
+<circle cx="618" cy="63" r="0.7" opacity=".6"/>
+<circle cx="755" cy="190" r="1.4" opacity=".6"/>
+<circle cx="892" cy="23" r="0.7" opacity=".6"/>
+<circle cx="1029" cy="202" r="0.7" opacity=".6"/>
+<circle cx="726" cy="87" r="0.7" opacity=".6"/>
+<circle cx="863" cy="318" r="0.7" opacity=".6"/>
+<circle cx="1000" cy="255" r="1.4" opacity=".6"/>
+<circle cx="697" cy="218" r="0.7" opacity=".6"/>
+<circle cx="834" cy="207" r="0.7" opacity=".6"/>
+<circle cx="971" cy="222" r="0.7" opacity=".6"/>
+<circle cx="668" cy="263" r="0.7" opacity=".6"/>
+<circle cx="805" cy="10" r="1.4" opacity=".6"/>
+<circle cx="942" cy="103" r="0.7" opacity=".6"/>
+<circle cx="639" cy="222" r="0.7" opacity=".6"/>
+<circle cx="776" cy="47" r="0.7" opacity=".6"/>
+<circle cx="913" cy="218" r="0.7" opacity=".6"/>
+<circle cx="610" cy="95" r="1.4" opacity=".6"/>
+<circle cx="747" cy="318" r="0.7" opacity=".6"/>
+<circle cx="884" cy="247" r="0.7" opacity=".6"/>
+<circle cx="1021" cy="202" r="0.7" opacity=".6"/>
+<circle cx="718" cy="183" r="0.7" opacity=".6"/>
+<circle cx="855" cy="190" r="1.4" opacity=".6"/>
+<circle cx="992" cy="223" r="0.7" opacity=".6"/>
+<circle cx="689" cy="282" r="0.7" opacity=".6"/>
+<circle cx="826" cy="47" r="0.7" opacity=".6"/>
+<circle cx="963" cy="158" r="0.7" opacity=".6"/>
+<circle cx="660" cy="295" r="1.4" opacity=".6"/>
+<circle cx="797" cy="138" r="0.7" opacity=".6"/>
+<circle cx="934" cy="327" r="0.7" opacity=".6"/>
+<circle cx="631" cy="222" r="0.7" opacity=".6"/>
+<circle cx="768" cy="143" r="0.7" opacity=".6"/>
+<circle cx="905" cy="90" r="1.4" opacity=".6"/>
+<circle cx="1042" cy="63" r="0.7" opacity=".6"/>
+<circle cx="739" cy="62" r="0.7" opacity=".6"/>
+<circle cx="876" cy="87" r="0.7" opacity=".6"/>
+<circle cx="1013" cy="138" r="0.7" opacity=".6"/>
+<circle cx="710" cy="215" r="1.4" opacity=".6"/>
+<circle cx="847" cy="318" r="0.7" opacity=".6"/>
+<circle cx="984" cy="127" r="0.7" opacity=".6"/>
+<circle cx="681" cy="282" r="0.7" opacity=".6"/>
+<circle cx="818" cy="143" r="0.7" opacity=".6"/>
+<circle cx="955" cy="30" r="1.4" opacity=".6"/>
+<circle cx="652" cy="263" r="0.7" opacity=".6"/>
+<circle cx="789" cy="202" r="0.7" opacity=".6"/>
+<circle cx="926" cy="167" r="0.7" opacity=".6"/>
+<circle cx="623" cy="158" r="0.7" opacity=".6"/>
+<circle cx="760" cy="175" r="1.4" opacity=".6"/>
+<circle cx="897" cy="218" r="0.7" opacity=".6"/>
+<circle cx="1034" cy="287" r="0.7" opacity=".6"/>
+<circle cx="731" cy="62" r="0.7" opacity=".6"/>
+<circle cx="868" cy="183" r="0.7" opacity=".6"/>
+<circle cx="1005" cy="10" r="1.4" opacity=".6"/>
+<circle cx="702" cy="183" r="0.7" opacity=".6"/>
+<circle cx="839" cy="62" r="0.7" opacity=".6"/>
+<circle cx="976" cy="287" r="0.7" opacity=".6"/>
+<circle cx="673" cy="218" r="0.7" opacity=".6"/></g>
+<g fill="none" stroke="#ffa485"><circle cx="835" cy="170" r="143" opacity=".3"/><circle cx="835" cy="170" r="130" stroke-dasharray="1 7.17" stroke-width="6" opacity=".7"/></g>
+<g clip-path="url(#disc)"><circle cx="835" cy="170" r="104" fill="url(#sun)"/>
+<rect x="730" y="174" width="211" height="1" fill="#271936"/>
+<rect x="730" y="183" width="211" height="1.5" fill="#271936"/>
+<rect x="730" y="192" width="211" height="2" fill="#271936"/>
+<rect x="730" y="201" width="211" height="2.5" fill="#271936"/>
+<rect x="730" y="210" width="211" height="3" fill="#271936"/>
+<rect x="730" y="219" width="211" height="3.5" fill="#271936"/>
+<rect x="730" y="228" width="211" height="4" fill="#271936"/>
+<rect x="730" y="237" width="211" height="4.5" fill="#271936"/>
+<rect x="730" y="246" width="211" height="5" fill="#271936"/>
+<rect x="730" y="255" width="211" height="5.5" fill="#271936"/>
+<rect x="730" y="264" width="211" height="6" fill="#271936"/>
+<rect x="730" y="273" width="211" height="6.5" fill="#271936"/></g>
+<g transform="rotate(-21 835 170)" fill="none" stroke="#ffeac5"><path d="M729 132 C563 128 570 218 835 218 S1107 128 941 132" stroke-width="2"/><circle cx="835" cy="218" r="7" fill="#fff4dc"/></g>
+<path stroke="#fff1df" fill="none" stroke-width="3" d="M28 57V28H57M1023 28H1052V57M28 283V312H57M1023 312H1052V283"/>
+<g font-family="monospace" font-size="17" letter-spacing="3" fill="#ffab86"><text x="72" y="87">● REC &#160; / &#160; KOLKATA → AMHERST</text><text x="72" y="257" fill="#c9c5df">SOFTWARE &#160; / &#160; AI &#160; / &#160; PHOTOGRAPHY</text></g>
+<text x="66" y="192" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="80" letter-spacing="-4" fill="#fff5e9">Sriyans Ghose</text>
+</svg>
