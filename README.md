@@ -2,4 +2,4 @@
 
 <p align="center">If I keep doing something by hand, I start wondering how to automate it.</p>
 
-![3D GitHub contribution calendar. Taller blocks indicate more activity.](./viewfinder.svg)
+![3D GitHub contribution calendar. Taller blocks indicate more activity.](./viewfinder.svg?v=skyline)
